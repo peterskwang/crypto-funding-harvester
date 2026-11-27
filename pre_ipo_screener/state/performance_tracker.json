@@ -254,6 +254,23 @@
       "exit_price": null,
       "holding_days": null,
       "return_pct": null
+    },
+    {
+      "ticker": "BBCI",
+      "name": "Bradbury Capital Inc. Ordinary Shares",
+      "direction": "SHORT",
+      "signal_type": "momentum_fade",
+      "style": "Day 1-2 momentum trade (high volatility, short hold)",
+      "flagged_date": "2026-11-27",
+      "entry_price": 2.21,
+      "status": "open",
+      "current_price": 2.21,
+      "unrealized_return_pct": null,
+      "days_held": 0,
+      "exit_date": null,
+      "exit_price": null,
+      "holding_days": null,
+      "return_pct": null
     }
   ]
 }
