@@ -1,26 +1,40 @@
 {
-  "last_weekly_run": "2026-11-23",
-  "upcoming_universe": [
-    {
-      "ticker": "CLYD",
-      "name": "Clywedog Therapeutics Holdings, Inc. Common Stock",
-      "listing_date": "2026-11-23",
-      "exchange": "NASDAQ",
-      "ipo_status": null,
-      "price_low": null,
-      "price_high": null,
-      "final_price": null,
-      "total_offer_size": null,
-      "sector_tag": "BIOTECH"
-    }
-  ],
+  "last_weekly_run": "2026-11-30",
+  "upcoming_universe": [],
   "analog_groups": {
+    "HEALTHCARE|unknown": {
+      "sector": "HEALTHCARE",
+      "tier": "unknown",
+      "count": 18,
+      "avg_week1_return": -0.14132996308539475,
+      "avg_month1_return": -0.13075282379602413,
+      "tickers": [
+        "CLYD",
+        "ZOAR",
+        "VVVV",
+        "WWB",
+        "IDXG",
+        "BBTX",
+        "ASPE",
+        "NORD",
+        "LYCA",
+        "DAVI",
+        "CTY",
+        "IAM",
+        "TRXB",
+        "RTSN",
+        "WORX",
+        "MMEDV",
+        "ADRX",
+        "ETRA"
+      ]
+    },
     "CONSUMER DEFENSIVE|unknown": {
       "sector": "CONSUMER DEFENSIVE",
       "tier": "unknown",
       "count": 1,
       "avg_week1_return": -0.26268115942028974,
-      "avg_month1_return": -0.26268115942028974,
+      "avg_month1_return": -0.4456521739130434,
       "tickers": [
         "CZZL"
       ]
@@ -28,65 +42,35 @@
     "TECHNOLOGY|unknown": {
       "sector": "TECHNOLOGY",
       "tier": "unknown",
-      "count": 6,
-      "avg_week1_return": -0.09351919638588992,
-      "avg_month1_return": -0.15171751943825212,
+      "count": 3,
+      "avg_week1_return": -0.18753523187317678,
+      "avg_month1_return": -0.23989292207569457,
       "tickers": [
         "ANT",
         "TRT",
-        "GIXI",
-        "PSQLW",
-        "PSQL",
-        "XLAB"
-      ]
-    },
-    "HEALTHCARE|unknown": {
-      "sector": "HEALTHCARE",
-      "tier": "unknown",
-      "count": 17,
-      "avg_week1_return": -0.12050015110953183,
-      "avg_month1_return": -0.13804477930010156,
-      "tickers": [
-        "ZOAR",
-        "VVVV",
-        "WWB",
-        "IDXG",
-        "NORD",
-        "ASPE",
-        "BBTX",
-        "LYCA",
-        "DAVI",
-        "CTY",
-        "IAM",
-        "RTSN",
-        "TRXB",
-        "WORX",
-        "MMEDV",
-        "ADRX",
-        "ETRA"
+        "GIXI"
       ]
     },
     "INDUSTRIALS|unknown": {
       "sector": "INDUSTRIALS",
       "tier": "unknown",
-      "count": 6,
-      "avg_week1_return": -0.35314235729118276,
-      "avg_month1_return": -0.2462283722417988,
+      "count": 5,
+      "avg_week1_return": -0.29691272064131125,
+      "avg_month1_return": -0.1538095773427624,
       "tickers": [
         "MDRN",
         "NANO",
         "AIOK",
         "ACCV",
-        "RZAI",
-        "TRBG"
+        "RZAI"
       ]
     },
     "CONSUMER CYCLICAL|unknown": {
       "sector": "CONSUMER CYCLICAL",
       "tier": "unknown",
       "count": 1,
-      "avg_week1_return": -0.049901768172888154,
-      "avg_month1_return": -0.004654677346229471,
+      "avg_week1_return": -0.01062543742444479,
+      "avg_month1_return": -0.007475981421390743,
       "tickers": [
         "HLT"
       ]
@@ -94,22 +78,21 @@
     "FINANCIAL SERVICES|unknown": {
       "sector": "FINANCIAL SERVICES",
       "tier": "unknown",
-      "count": 12,
-      "avg_week1_return": -0.1254967947658848,
-      "avg_month1_return": -0.18345502011319437,
+      "count": 11,
+      "avg_week1_return": -0.09843075003392462,
+      "avg_month1_return": -0.09427750456791392,
       "tickers": [
         "NARA",
         "GBC",
         "SATS",
-        "XRPN",
         "XRPNW",
+        "XRPN",
         "BBCI",
         "FJDI",
         "OIG",
         "WCCB",
         "SWRD",
-        "JONE",
-        "ADBT"
+        "JONE"
       ]
     },
     "BASIC MATERIALS|unknown": {
@@ -117,7 +100,7 @@
       "tier": "unknown",
       "count": 7,
       "avg_week1_return": -0.047360250934215545,
-      "avg_month1_return": -0.12387558650599481,
+      "avg_month1_return": -0.11716008571365304,
       "tickers": [
         "GUNN",
         "APXC",
@@ -132,8 +115,8 @@
       "sector": "COMMUNICATION SERVICES",
       "tier": "unknown",
       "count": 2,
-      "avg_week1_return": 0.012982736393699984,
-      "avg_month1_return": -0.005429908637408155,
+      "avg_week1_return": 0.1050370522145955,
+      "avg_month1_return": -0.020844858791790447,
       "tickers": [
         "NXDR",
         "LUMN"
@@ -143,8 +126,8 @@
       "sector": "ENERGY",
       "tier": "unknown",
       "count": 1,
-      "avg_week1_return": 0.0009496676163342628,
-      "avg_month1_return": 0.0018993352326686942,
+      "avg_week1_return": 0.0028462998102467872,
+      "avg_month1_return": 0.005692599620493406,
       "tickers": [
         "GOW"
       ]
@@ -157,16 +140,6 @@
       "avg_month1_return": -0.2627118644067796,
       "tickers": [
         "NWCL"
-      ]
-    },
-    "REAL ESTATE|unknown": {
-      "sector": "REAL ESTATE",
-      "tier": "unknown",
-      "count": 1,
-      "avg_week1_return": -0.14117647058823532,
-      "avg_month1_return": 0.04470588235294127,
-      "tickers": [
-        "OPAD"
       ]
     }
   },
